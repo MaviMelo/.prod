@@ -36,7 +36,7 @@ php artisan boost:install --force
 Estenções: 
 	Laravel; Laravel Blade Formatter.
  
- */
+*/
 
 /**
  * Outros Comandos artisan úteis:
