@@ -70,3 +70,56 @@ Não decore a tabela inteira. Escolha **10 frases** para levar para a apresenta�
 
 ---
 ---
+
+## Slides
+
+---
+
+### 1 - Free courses (from another platform) organized into learning paths.
+
+- Good afternoon, everyone. My name is... and this is... ;
+- Today I would like to talk about... (the Projourney) ;
+- It's basically... (Free courses from another platform organized into learning paths) ;
+- It is a... (Academic project for;) ;
+
+---
+
+### 2 TEACHER and STUDENTS
+
+- it is of the discipline from PROJECT IV;
+- that is of the TEACHER Liliane Alves; 
+- And as I already said,  stusents: Maviael and Gabrial. ;
+
+---
+
+### 3 - Context and problem
+
+- First, I’d like to talk about... and explain... ;
+- It's true that... this is a big truth, but... ; 
+- then... ;
+- I believe that you all already have this bad experience ;
+
+--- 
+
+### 4 - Approach and solution
+
+- Now, let me talk about the solution: the Projourney;
+- Yes, we have the solution for your studs: (the Projourney organizes...);
+- And this is powerful tool;
+- because organization is a gain of time, and time is life;
+
+---
+
+### 5 - Results and current stage
+
+- Now, I want talk of the current stage of the platform ;
+- Currently the project is working web... ;
+- this is the best feed back about a the, course feed back of the users;
+- tools with LIBRAS language; 
+
+---
+
+### 8 - Conclusion 
+
+- I want thank you for your attention. 
+
